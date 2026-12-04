@@ -29,5 +29,7 @@ cask "twinkle" do
     Twinkle is not notarized by Apple. This cask takes the quarantine mark off the app so
     that macOS opens it. If you would rather build it yourself, see "Build from source" at
     #{homepage}
+
+    Twinkle is not affiliated with Anthropic or OpenAI.
   EOS
 end
