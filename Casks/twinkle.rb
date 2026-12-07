@@ -1,6 +1,6 @@
 cask "twinkle" do
-  version "1.4.0"
-  sha256 "926af81a877d5f4708df0d4e5f10fa93f3142fcf806ba4ce2b7f5100c6e8d397"
+  version "1.5.0"
+  sha256 "89c5db0594a15ac279fffa693f3d97c90b7c4b835086d287702c8504f09e56d6"
 
   url "https://github.com/maciaszczykm/twinkle/releases/download/v#{version}/Twinkle-#{version}.zip"
   name "Twinkle"
