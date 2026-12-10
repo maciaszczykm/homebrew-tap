@@ -1,6 +1,6 @@
 cask "insomnia" do
-  version "1.2.0"
-  sha256 "430d9702bbf882d3a9ae7594213038359a49c2b408b3b679cb5e5c59bd21f62f"
+  version "1.2.1"
+  sha256 "9b087a3044d646cbe91bd9b3fc324eed4d4efc337b6c8d450192674c30c55e31"
 
   url "https://github.com/maciaszczykm/insomnia/releases/download/v#{version}/Insomnia-#{version}.zip"
   name "Insomnia"
